@@ -1,0 +1,110 @@
+{
+ "fuso": "Europe/Rome",
+ "metricool_blogId": "9420671",
+ "video": [
+  {
+   "chiave": "00_capodanno",
+   "file": "5af52d123efb.mp4",
+   "uscita": "2026-12-31 17:30",
+   "metricool_uuid": "-5704698772320009585",
+   "rete": "tiktok",
+   "audio": "base+effetti",
+   "stato": "programmato",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "01_primo_gennaio",
+   "file": "c3c3d06d37bb.mp4",
+   "uscita": "2027-01-01 18:00",
+   "metricool_uuid": "7417608522217900318",
+   "rete": "tiktok",
+   "audio": "base+effetti",
+   "stato": "programmato",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "02_parenti",
+   "file": "a3738dabbb0b.mp4",
+   "uscita": "2027-01-02 12:00",
+   "metricool_uuid": "-396636290120005764",
+   "rete": "tiktok",
+   "audio": "base+effetti",
+   "stato": "programmato",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "03_gaming",
+   "file": "e921cacea1c7.mp4",
+   "uscita": "2027-01-03 18:00",
+   "metricool_uuid": "1841265157275995436",
+   "rete": "tiktok",
+   "audio": "base+effetti",
+   "stato": "programmato",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "04_palestra",
+   "file": "13d6bf6c3912.mp4",
+   "uscita": "2027-01-04 18:00",
+   "metricool_uuid": "6707407222906896511",
+   "rete": "tiktok",
+   "audio": "base+effetti",
+   "stato": "programmato",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "05_situationship",
+   "file": "4ae4a230efa6.mp4",
+   "uscita": "2027-01-05 18:00",
+   "metricool_uuid": "5937107545096014011",
+   "rete": "tiktok",
+   "audio": "base+effetti",
+   "stato": "programmato",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "06_epifania",
+   "file": "9101f3d49767.mp4",
+   "uscita": "2027-01-06 18:00",
+   "metricool_uuid": "-4099248867509778608",
+   "rete": "tiktok",
+   "audio": "base+effetti",
+   "stato": "programmato",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "07_rientro",
+   "file": "d3c917870343.mp4",
+   "uscita": "2027-01-07 18:00",
+   "metricool_uuid": "-4466299566270624767",
+   "rete": "tiktok",
+   "audio": "base+effetti",
+   "stato": "programmato",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  }
+ ]
+}

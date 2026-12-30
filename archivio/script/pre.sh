@@ -1,0 +1,2 @@
+k=$1; src=/home/user/settimana_1/${k}_con_base.mp4; [ $k = 00_capodanno ] && src=/home/user/rivoluzione_v2_con_base.mp4
+ffmpeg -v error -y -loop 1 -framerate 30 -t 0.2 -i wk/cover_$k.png -i $src -filter_complex "[0:v]scale=1080:1920,setsar=1,format=yuv420p[a];[1:v]setsar=1,format=yuv420p[b];[a][b]concat=n=2:v=1[v];[1:a]adelay=200:all=1[s]" -map '[v]' -map '[s]' -r 30 -c:v libx264 -crf 20 -preset veryfast -maxrate 9M -bufsize 18M -threads 2 -c:a aac -b:a 192k -movflags +faststart up/$k.mp4 && echo ok $k

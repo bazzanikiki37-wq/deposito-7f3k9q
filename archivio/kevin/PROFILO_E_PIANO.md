@@ -13,42 +13,29 @@
 - **Tormentone**: "Hai dormito tre ore e sei di turno alla Fabbrica Abusiva."
 - **Hashtag fisso**: #kevinhadormitotreore
 
-## Formula (60-68 secondi)
-1. 0-3 s: tormentone, faccia in primo piano.
-2. 3-9 s: Zia Patrizia da' un compito banale. "Facile."
-3. 9-50 s: un'assurdita' ogni 2 secondi circa, sempre piu' grande.
-4. 50-60 s: rientro brusco, "tutto normale".
-5. Fine: Zia Patrizia guarda, guarda Kevin, battuta che richiama il compito.
-In alto il cartellino con la seconda battuta; al centro una parola alla volta.
+## Formula, versione 2 (47-63 secondi)
+Misurata sui video di @segnaleassentereal: il compito arriva entro 3 s, la prima assurdita' fra 6 e 10 s.
+1. 0-1,3 s: "Hai dormito tre ore." Faccia in primo piano, con l'oggetto della puntata gia' in scena.
+2. 1,3-3,5 s: Zia Patrizia da' un compito banale. Niente presentazioni, niente "facile".
+3. entro 8 s: prima assurdita'.
+4. poi un'assurdita' ogni 2 secondi circa, sempre piu' grande.
+5. rientro brusco, "tutto normale", battuta secca di Zia Patrizia.
 
-## Calendario
-| Quando | Video | File | Sostituisce |
-|---|---|---|---|
-| gio 31/12 17:30 | 1. L'anno nuovo | k1_7c41e9.mp4 | 00_capodanno |
-| ven 01/01 18:00 | 2. Il calzino | k2_b05d38.mp4 | 01_primo_gennaio |
-| dom 03/01 18:00 | 3. Altri cinque minuti | k3_e92f6a.mp4 | 03_gaming |
+## Calendario (ora italiana)
+Lui: 26 video in 13 giorni (18-30 dicembre), circa 2 al giorno, uno verso le 13 e uno la sera.
 
-Il terzo va per forza di domenica: la battuta finale e' "Kevin. È domenica."
+| Quando | Episodio | File |
+|---|---|---|
+| gio 31/12 13:07 | 1. L'anno nuovo | k1_4d9a27.mp4 |
+| gio 31/12 17:47 | 2. La luce | k4_a2e8c4.mp4 |
+| ven 01/01 13:07 | 3. Il calzino | k2_c86e13.mp4 |
+| ven 01/01 20:07 | 4. L'umido | k5_5b30d9.mp4 |
+| sab 02/01 13:07 | 5. Il caffe' | k6_e417a6.mp4 |
+| sab 02/01 20:07 | 6. Il telefono | k7_93cd2f.mp4 |
+| dom 03/01 13:07 | 7. Altri cinque minuti | k3_71fb50.mp4 |
 
-### 1. L'anno nuovo
-- Titolo: Kevin ha premuto il bottone del 2027
-- Testo: hai dormito tre ore e dovevi solo premere un bottone 🏭 che mese sei? io febbraio #kevinhadormitotreore #capodanno #animazione #comicità #perte
-- Primo commento: chi ha aperto la scatola dei lunedì?
-### 2. Il calzino
-- Titolo: Dove finiscono i calzini persi
-- Testo: ecco dove finiscono i calzini che perdi 🧦 manda questo a chi ne ha solo spaiati #kevinhadormitotreore #calzini #animazione #comicità #perte
-- Primo commento: quanti calzini senza coppia hai nel cassetto? sii sincero
-### 3. Altri cinque minuti
-- Titolo: Altri cinque minuti
-- Testo: manda questo a quello che dice sempre "altri cinque minuti" ⏰ #kevinhadormitotreore #sveglia #animazione #comicità #perte
-- Primo commento: quante sveglie metti? io 7, tutte offese
-
-## Prossimi episodi (idee)
-- "Kevin, butta l'umido": il bidone ha un codice a barre, un tribunale e un cugino.
-- "Kevin, rispondi al telefono": e' il call center, ma chiama dal futuro.
-- "Kevin, prendi una vite": reparto viti, 4 milioni di cassetti, una e' laureata.
-- "Kevin, chiudi la porta": la porta non e' d'accordo.
-- "Kevin, cinque minuti di pausa": la pausa scappa.
+"Altri cinque minuti" va per forza di domenica.
+Titoli, testi e primi commenti sono su Metricool.
 
 ## Come decidere dopo i primi tre
 Guardare condivisioni / visualizzazioni a 48 ore. Riferimento @segnaleassentereal: circa 3,5%. Rifare lo schema dell'episodio con il valore piu' alto. Da soli tre video non si conclude niente: servono almeno 8-10 episodi.

@@ -104,4 +104,4 @@ norm:S=>{const f=EP.ep1.norm(S);const d=dragon(S.s,[1.35,0,-1.5],-.5,.85);return
 guard:S=>guard(S,(z,k)=>{const p=phone(S.s,[.55,1.0,.95],.5);S.up.push(t=>{p.rotation.z=sin(t*5)*.05;p.f.lid(.6)})}),
 fine:S=>{const p=phone(S.s,[.5,.7,.9],.48);const d=dragon(S.s,[-1.2,-3,-1.1],.4,.75);const f=ziaTalk(S,{after(z,t){if(t>2.1){z.f.mouth('flat');z.arms(.9,.9)}}});return t=>{f(t);p.f.lid(.3).mouth('smile').look(-.5,.3);d.position.y=t>2.5?.35*pop(t,2.5):-4;d.f.lid(.3);d.j.rotation.x=.2}}
 };
-export {EP};
+export {EP,cup,phone,uncle,bin,L,norm,wob,under,machine};

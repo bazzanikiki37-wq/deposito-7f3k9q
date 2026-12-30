@@ -33,8 +33,14 @@ Lui: 26 video in 13 giorni (18-30 dicembre), circa 2 al giorno, uno verso le 13 
 | sab 02/01 13:07 | 5. Il caffe' | k6_e417a6.mp4 |
 | sab 02/01 20:07 | 6. Il telefono | k7_93cd2f.mp4 |
 | dom 03/01 13:07 | 7. Altri cinque minuti | k3_71fb50.mp4 |
+| dom 03/01 20:07 | 8. Il frigo | k8_2fd7b1.mp4 |
+| lun 04/01 13:07 | 9. Il cartellino | k9_b94e60.mp4 |
+| lun 04/01 20:07 | 10. La vite | k10_6c13fa.mp4 |
+| mar 05/01 13:07 | 11. La fotocopia | k11_d805e7.mp4 |
+| mar 05/01 20:07 | 12. La Befana | k12_3ea94c.mp4 |
 
-"Altri cinque minuti" va per forza di domenica.
+Il meme "Rientro a scuola" (7/1) e' in bozza: esce solo Kevin.
+"La Befana" va la sera del 5. "Altri cinque minuti" va per forza di domenica.
 Titoli, testi e primi commenti sono su Metricool.
 
 ## Come decidere dopo i primi tre

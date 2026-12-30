@@ -189,6 +189,61 @@
    "commenti": null,
    "condivisioni": null,
    "stato": "programmato su Metricool, copia verificata"
+  },
+  {
+   "chiave": "k8_frigo",
+   "file": "k8_2fd7b1.mp4",
+   "uscita": "2027-01-03 20:07",
+   "rete": "tiktok",
+   "stato": "in lavorazione",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "k9_cartellino",
+   "file": "k9_b94e60.mp4",
+   "uscita": "2027-01-04 13:07",
+   "rete": "tiktok",
+   "stato": "in lavorazione",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "k10_vite",
+   "file": "k10_6c13fa.mp4",
+   "uscita": "2027-01-04 20:07",
+   "rete": "tiktok",
+   "stato": "in lavorazione",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "k11_fotocopia",
+   "file": "k11_d805e7.mp4",
+   "uscita": "2027-01-05 13:07",
+   "rete": "tiktok",
+   "stato": "in lavorazione",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "k12_befana",
+   "file": "k12_3ea94c.mp4",
+   "uscita": "2027-01-05 20:07",
+   "rete": "tiktok",
+   "stato": "in lavorazione",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
   }
  ]
 }

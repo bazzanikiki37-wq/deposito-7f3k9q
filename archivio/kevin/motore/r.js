@@ -1,0 +1,8 @@
+const {chromium}=require('playwright'),fs=require('fs');const [,,ep,mode,...a]=process.argv;const D=JSON.parse(fs.readFileSync(ep+'.json'));
+(async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>{if(m.type()==='error')console.log('C',m.text().slice(0,300))});
+const font=fs.readFileSync('node_modules/@fontsource/lilita-one/files/lilita-one-latin-400-normal.woff2').toString('base64');
+await p.setContent(`<style>@font-face{font-family:Lilita;src:url(data:font/woff2;base64,${font})}body{margin:0}</style><body></body>`);await p.addScriptTag({path:'bundle.js'});await p.evaluate(()=>window.ready);
+await p.evaluate(D=>{window.D=D},D);const F=(f)=>p.evaluate(([e,f])=>window.frame(e,window.D,f),[ep,f]);
+if(mode==='prev'){fs.mkdirSync('pv',{recursive:true});const [m,n]=[+a[0],+a[1]];for(let i=0;i<D.length;i++)if(i%n===m){for(const q of[.3,.8]){const s=D[i];try{fs.writeFileSync(`pv/${ep}_${String(i).padStart(2,'0')}_${q*10}.jpg`,Buffer.from(await F(Math.round((s.t+(i===D.length-1&&q>.5?.93:q)*s.d)*30)),'base64'))}catch(e){console.log(s.id,e.message.slice(0,300))}}}}
+else{const [m,n]=[+a[0],+a[1]];const dir='fr_'+ep;fs.mkdirSync(dir,{recursive:true});const tot=Math.round((D.at(-1).t+D.at(-1).d)*30);const s=Math.floor(tot*m/n),e=Math.floor(tot*(m+1)/n);const t0=Date.now();for(let f=s;f<e;f++){const o=`${dir}/${String(f).padStart(5,'0')}.jpg`;if(fs.existsSync(o)&&mode!=='force')continue;fs.writeFileSync(o,Buffer.from(await F(f),'base64'));if(f===s+60)console.log('ms/fr',(Date.now()-t0)/60)}}
+await b.close()})()

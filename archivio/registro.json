@@ -105,6 +105,42 @@
    "like": null,
    "commenti": null,
    "condivisioni": null
+  },
+  {
+   "chiave": "k1_anno_nuovo",
+   "file": "k1_7c41e9.mp4",
+   "uscita": "2026-12-31 17:30",
+   "rete": "tiktok",
+   "sostituisce": "00_capodanno",
+   "stato": "pronto, da caricare su Metricool",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "k2_calzino",
+   "file": "k2_b05d38.mp4",
+   "uscita": "2027-01-01 18:00",
+   "rete": "tiktok",
+   "sostituisce": "01_primo_gennaio",
+   "stato": "pronto, da caricare su Metricool",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
+  },
+  {
+   "chiave": "k3_cinque_minuti",
+   "file": "k3_e92f6a.mp4",
+   "uscita": "2027-01-03 18:00",
+   "rete": "tiktok",
+   "sostituisce": "03_gaming",
+   "stato": "pronto, da caricare su Metricool",
+   "visualizzazioni": null,
+   "like": null,
+   "commenti": null,
+   "condivisioni": null
   }
  ]
 }
